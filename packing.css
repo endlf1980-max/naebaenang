@@ -246,9 +246,10 @@ body.fieldMode>main,body.fieldMode #dock,#field[hidden],#field [hidden],#returnF
 }
 
 /* 쿠팡 파트너스 대가성 안내 + 추천 링크 (상단 첫 화면 노출) */
-#field .aff{width:min(1152px,92%);margin:14px auto 0;padding:10px 12px;border:1px solid #edc77c;border-left:6px solid #c9751a;border-radius:14px;background:#fff5dc;color:#5a3b08;display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
-#field .affNotice{flex:1 1 320px;min-width:0;margin:0;font-size:14px;font-weight:650;line-height:1.5;letter-spacing:-.02em;color:#5a3b08}
+#field .aff{width:min(1152px,92%);margin:14px auto 0;padding:10px 12px;border:1px solid #edc77c;border-left:6px solid #c9751a;border-radius:14px;background:#fff5dc;color:#5a3b08;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+#field .affNotice{min-width:0;margin:0;font-size:14px;font-weight:650;line-height:1.5;letter-spacing:-.02em;color:#5a3b08}
 #field .affBadge{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:6px;background:#b4580c;color:#fff;font-size:12px;font-weight:800;letter-spacing:0;vertical-align:1px}
+#field .affLinks{display:flex;flex-wrap:wrap;gap:8px}
 #field .affLink{flex:0 1 auto;display:flex;align-items:center;gap:10px;min-height:52px;padding:7px 14px 7px 8px;border-radius:13px;background:#136651;color:#fff;text-decoration:none;font-weight:750;line-height:1.3;box-shadow:0 2px 8px #0d4a3a26;transition:background .15s}
 #field .affLink:hover{background:#0c5340}
 #field .affLink:focus-visible{outline:3px solid #e5842d;outline-offset:2px}
@@ -257,9 +258,9 @@ body.fieldMode>main,body.fieldMode #dock,#field[hidden],#field [hidden],#returnF
 #field .affText{display:flex;flex-direction:column;min-width:0}
 #field .affText strong{font-size:15px;font-weight:750;letter-spacing:-.03em;color:#fff}
 #field .affText small{margin-top:1px;font-size:12px;font-weight:500;color:#d9efe2;letter-spacing:-.02em}
-#field .affArrow{font-size:17px;font-weight:700;color:#d9f899;line-height:1}
+#field .affArrow{font-size:17px;font-weight:700;color:#d9f899;line-height:1;margin-left:6px}
 @media(max-width:800px){
- #field .aff{margin-top:10px;padding:9px 10px}
- #field .affLink{flex:1 1 100%;justify-content:flex-start}
+ #field .aff{margin-top:10px;padding:9px 10px;gap:8px}
+ #field .affLink{flex:1 1 100%}
  #field .affArrow{margin-left:auto}
 }
