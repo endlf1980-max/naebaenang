@@ -255,7 +255,7 @@ body.fieldMode>main,body.fieldMode #dock,#field[hidden],#field [hidden],#returnF
 #field .affLink:focus-visible{outline:3px solid #e5842d;outline-offset:2px}
 #field .affIcon{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#0d5341;color:#d9f899;flex:none}
 #field .affIcon svg{width:20px;height:20px;margin:0}
-#field .affText{display:flex;flex-direction:column;min-width:0}
+#field .affText{display:flex;flex-direction:column;flex:1;min-width:0}
 #field .affText strong{font-size:15px;font-weight:750;letter-spacing:-.03em;color:#fff}
 #field .affText small{margin-top:1px;font-size:12px;font-weight:500;color:#d9efe2;letter-spacing:-.02em}
 #field .affArrow{font-size:17px;font-weight:700;color:#d9f899;line-height:1;margin-left:6px}
