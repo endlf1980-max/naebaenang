@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>장비·여행 기록 백업 | 내배낭</title>
+<link rel="icon" href="./icon.png">
+<style>
+*{box-sizing:border-box}body{background:#f2f5f2;color:#18352d;font:16px/1.6 system-ui,sans-serif;letter-spacing:-.025em;margin:0;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:540px;margin:auto;padding:24px 16px 60px}a{color:#15624d;text-decoration:none;font-weight:650}
+section{background:white;border:1px solid #dde7df;border-radius:20px;margin:18px 0;padding:22px}
+h1{font-size:25px;margin:24px 0 0}h2{font-size:19px;margin:0 0 10px}p,ul{margin:10px 0;color:#50665e;font-size:15px}ul{max-height:200px;overflow:auto;padding-left:20px}
+button,input{font:inherit;width:100%;margin:12px 0 0}button{cursor:pointer;background:#12654f;color:white;border:0;padding:13px;border-radius:13px;font-weight:700}
+[role=alert]{color:#953c25}strong{font-size:18px}
+</style></head><body><main>
+<a href="./">← 내배낭</a><h1>장비·여행 기록 백업</h1>
+<section><h2>이 기기에 저장된 기록</h2><strong id="counts"></strong><ul id="trips" hidden></ul>
+<p id="notice">장비 수와 여행 이름을 확인한 뒤 저장하세요. 배낭에 담은 장비도 창고 수에 포함됩니다.</p>
+<button id="download" hidden>JSON 파일로 저장</button></section>
+<div id="restore"></div>
+<p>파일에는 여행지와 날짜가 포함됩니다. 공개 사이트에 올리지 말고 개인 파일로 보관하세요. 외부 웹용 새 사이트에서는 이 화면에서 백업을 불러올 수 있어요.</p>
+</main><script src="./backup.js"></script><script src="./restore.js"></script></body></html>

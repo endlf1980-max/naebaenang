@@ -1,0 +1,246 @@
+body.fieldMode{margin:0;background:#f4f6f5;color:#172e2a;padding:0}
+body.fieldMode>main,body.fieldMode #dock,#field[hidden],#field [hidden],#returnField[hidden]{display:none!important}
+#returnField{display:block;margin:12px auto}
+#field{--green:#136651;--muted:#5a716b;--line:#e4ebe8;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;color:#192f2b;letter-spacing:-.035em;word-break:keep-all;overflow-wrap:anywhere;min-height:100vh;padding:0 0 54px}
+#field *{box-sizing:border-box}
+#field svg{position:static;opacity:1;display:inline-block;flex:none;width:20px;height:20px;vertical-align:middle}
+#field input,#field select,#field button{font:inherit;letter-spacing:inherit;color:#203932;border:1px solid #d4e0db;border-radius:11px;background:white;padding:10px 13px;min-height:44px;min-width:0;margin:0}
+#field input::placeholder{color:#687d76;opacity:1}
+#field button{cursor:pointer;display:inline-flex;gap:6px;align-items:center;justify-content:center;font-size:14px;font-weight:650;line-height:1.45;transition:background .15s}
+#field button:disabled{opacity:.6;cursor:default}
+#field :focus-visible{outline:3px solid #e5842d;outline-offset:2px}
+#field h1,#field h2,#field h3,#field p{margin:0;line-height:1.45}
+#field .top{background:white;border-bottom:1px solid var(--line)}
+#field .bar,#fieldView,#fieldStatus{width:min(1152px,92%);margin:auto}
+#field .bar,#field .line,#field .heading,#field .brand,#field .actions,#field .stats,#field .date,#field .item,#field .record,#field .put,#field .check,#field .desk{display:flex;align-items:center;gap:10px}
+#field .bar{height:76px;gap:40px}
+#field .brand{font-weight:850;letter-spacing:-.065em;color:#0a4437;font-size:24px;gap:9px}
+#field .brand svg{width:37px;height:37px}
+#field .actions{margin-left:auto}
+#field .desk button,#field .link,#field .pencil,#field .sendBack{border:0;background:transparent;color:var(--muted);padding:8px}
+#field .desk button{font-size:16px;padding:9px 16px}
+#field .desk .on,#field .soft,#field .tile:hover{background:#e7f4ed;color:#11604d;border-color:transparent}
+#field .primary,#field .filters .active{color:white;background:var(--green);border-color:transparent}
+#field .primary:hover{background:#0c5340}
+#field .line{gap:6px;flex-wrap:wrap}
+#field .scene{padding:28px 36px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:220px;margin:24px 0;color:white;border-radius:24px;overflow:hidden;background:linear-gradient(90deg,#082c2bec 0%,#0a3633a1 31%,transparent 66%),url('./ridge.webp') center 46%/cover #17493e}
+#field .scene h1{font-size:clamp(28px,3vw,38px);font-weight:780;line-height:1.25;letter-spacing:-.055em;max-width:80%;margin:7px 0}
+#field .scene p,#field .date,#field .scene small{color:#f3f7f4;font-weight:500}
+#field .scene .pencil{color:white;vertical-align:middle;margin-left:6px;background:#102d2d59;border-radius:100%;width:42px}
+#field .stats{gap:20px;font-size:15px;margin:10px 0}
+#field strong{color:inherit;font-size:inherit;margin:0}
+#field .stats strong{color:#fff8e9;display:block;font-weight:750;font-size:20px;margin-left:0;font-variant-numeric:tabular-nums}
+#field .progress{height:6px;width:min(330px,100%);background:#ffffff42;border-radius:8px;overflow:hidden}
+#field .progress div{background:#ffc47c;height:100%;border-radius:inherit}
+#field .sun{background:#fff4dc;color:#173d33;border:0;margin-top:18px;padding:11px 18px}
+#field .workspace{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:20px}
+#field .box{border:1px solid #dfe7e3;background:white;color:#193832;border-radius:21px;padding:18px 24px 14px;box-shadow:0 4px 15px #19362b04}
+#field .heading{justify-content:space-between;margin-bottom:14px;min-height:44px}
+#field h2{font-size:21px;font-weight:750;letter-spacing:-.05em}
+#field h3{font-size:17px;margin:16px 0}
+#field .count{color:var(--green);font-size:17px;font-weight:700;margin-left:8px}
+#field .searchBox{position:relative}
+#field .searchBox svg{position:absolute;left:16px;top:15px;color:#53726a}
+#field .searchBox input{width:100%;padding-left:46px;min-height:50px;color:#14362c;background:#f5f8f7;border-color:#dae6e0;border-radius:14px}
+#field .starterGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-bottom:10px}
+#field .tile{display:flex;flex-direction:column;gap:8px;border-color:var(--line);padding:14px 5px;border-radius:16px}
+#field .gearMark{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:14px;flex:none;background:#e4f1e9;color:#25745e}
+#field .gearMark svg{width:25px;height:25px;margin:0}
+#field .gearMark.lavender{background:#f0ebfa;color:#715497}
+#field .gearMark.aqua{background:#e0f4f6;color:#146f83}
+#field .gearMark.slate{background:#edf0f4;color:#4d6174}
+#field .stockMeta{display:block}
+#field .stockLine>.gearMark{margin-right:5px}
+#field .orange{background:#fff0e1;color:#b85418}
+#field .blue{background:#e7effb;color:#446f9d}
+#field .gold{background:#fcf3d9;color:#936a10}
+#field .sand{background:#f4ebe3;color:#895836}
+#field .filters{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:13px;border-bottom:1px solid var(--line)}
+#field .filters button{border:0;background:#f0f4f2;color:#46655a;min-height:38px;border-radius:19px;padding:7px 13px}
+#field .item,#field .record,#field .resultRow{border-bottom:1px solid var(--line);min-height:81px;gap:8px}
+#field .item:last-child,#field .record:last-child{border-bottom:0}
+#field .grow{flex:1;min-width:0;text-align:left;overflow-wrap:anywhere;font-size:16px;font-weight:650;line-height:1.45}
+#field small{font-weight:450;display:block;color:var(--muted);font-size:14px;margin-top:3px;letter-spacing:-.02em}
+#field .pickGear,#field .resultRow,#field .check{flex:1;min-width:0;gap:13px;padding:12px 0;border:0;background:transparent;cursor:pointer}
+#field .resultRow{width:100%;border-bottom:1px solid var(--line);border-radius:0}
+#field .put,#field .resultRow strong{color:var(--green);font-size:14px;background:#edf6f1;padding:8px 11px;gap:3px;border-radius:11px}
+#field .put svg{width:17px}
+#field .pickGear:hover .put,#field .resultRow:enabled:hover strong{background:var(--green);color:white}
+#field .check input{padding:0;flex:none;accent-color:var(--green);width:24px;height:24px;min-height:24px}
+#field .packed{text-decoration:line-through;color:#71837c}
+#field .sendBack{padding:8px 5px;color:#536e63}
+#field .sendBack svg{width:17px}
+#field .link:hover,#field .sendBack:hover,#field .desk button:hover{background:#f0f6f2}
+#field .danger{color:#ac3d2a;border-color:#efdbd6}
+#field .confirm,#field .record{padding:16px 0}
+#field .confirm .line{margin-top:8px}
+#field .empty{color:var(--muted);padding:36px 0;text-align:center}
+#field #fieldResults{max-height:42vh;overflow:auto;scrollbar-width:thin}
+#field #fieldResults .link{position:sticky;bottom:0;background:#fff}
+#field .item input[type=number]{width:68px}
+#field .form label{display:block;margin:16px 0;font-size:15px;color:#22483e}
+#field .form input,#field .form select{display:block;width:100%;font-size:16px;margin-top:7px}
+#field .form button{min-width:88px}
+#field .sheet{width:min(100%,560px);margin:36px auto}
+#field .sheet .box{padding:24px}
+#field .tabs,#field .mobileAdd{display:none}
+#fieldStatus:not(:empty),#field .feedback:not(:empty){position:fixed;bottom:calc(90px + env(safe-area-inset-bottom));z-index:30;left:50%;transform:translateX(-50%);background:#143e36;color:white;text-align:center;border-radius:14px;box-shadow:0 4px 22px #071e1722;padding:11px 16px;width:max-content;max-width:92vw;pointer-events:none;font-size:14px}
+#fieldStatus:not(:empty){background:#903524;z-index:31}
+#field #registeredNotice:not(:empty){font-size:14px;color:#16684b;padding:8px 0}
+#field .single .checklist{display:none}
+#field .single{grid-template-columns:minmax(0,1fr)}
+#field .single .starterGrid{grid-template-columns:repeat(8,minmax(0,1fr))}
+@media(max-width:940px){
+ #field .bar{gap:12px}
+ #field .box{padding:16px}
+ #field .desk button{padding:8px}
+ #field .workspace{gap:14px}
+ #field .sendBack{flex-direction:column;font-size:13px;gap:3px}
+ #field .single .starterGrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:800px){
+ #field{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+ #field .bar{height:63px}
+ #field .brand{font-size:21px;gap:7px}
+ #field .brand svg{width:31px;height:31px}
+ #field .desk,#field .show-gear .checklist,#field .show-pack .stock{display:none}
+ #field .workspace,#field .show-pack .checklist{display:block}
+ #field .tabs{position:fixed;left:0;bottom:0;z-index:20;background:white;border-top:1px solid var(--line);display:flex;width:100%;padding:6px 0 calc(6px + env(safe-area-inset-bottom));box-shadow:0 -3px 20px #0c403309}
+ #field .tabs button{position:relative;flex:1;display:flex;flex-direction:column;font-size:14px;gap:4px;padding:5px 0;background:none;border:0;color:#647570}
+ #field .tabs .on{color:#0a624e;font-weight:800}
+ #field .tabs svg{height:23px;width:23px}
+ #field .badge{position:absolute;top:0;left:calc(50% + 8px);padding:0 5px;min-width:18px;border-radius:20px;font-size:12px;line-height:18px;color:white;background:#b64715}
+ #field .mobileAdd{display:flex;width:100%;margin-top:12px}
+ #field .scene{border-radius:19px;padding:20px;min-height:178px;margin:14px 0;background-size:cover;background-position:77% center;background-image:linear-gradient(90deg,#082c2bd9 0%,#0a363378 52%,transparent 87%),linear-gradient(0deg,#002c2aa6,transparent 55%),url('./ridge.webp')}
+ #field .stats{gap:26px;font-size:14px}
+ #field .stats strong{font-size:17px;margin-left:0}
+ #field .scene h1{font-size:26px;max-width:88%}
+ #field .scene p{font-size:14px;max-width:65%}
+ #field .box{border-radius:18px}
+ #field .actions{gap:5px}
+ #field .actions button{padding:7px 9px;min-height:40px}
+ #field .actions button svg{width:17px}
+ #field .record{flex-wrap:wrap}
+ #field .record .line{width:100%;margin-top:5px}
+ #field .heading{gap:4px;margin-bottom:10px}
+ #field h2{font-size:19px}
+ #field .sheet{margin:16px auto}
+ #field .sheet .box{padding:16px}
+ #field .item{min-height:74px}
+ #field .starterGrid{gap:6px}
+ #field .pickGear,#field .check{gap:9px}
+ #field .filters button{padding:6px 11px}
+}
+@media(max-width:460px){
+ #field .actions #legacyOpen span{display:none}
+ #field .actions #legacyOpen{width:42px}
+ #field .actions #legacyOpen svg{width:22px;height:22px}
+ #field .scene h1{font-size:24px}
+ #field .heading .line{gap:2px}
+ #field .heading .soft{padding:8px}
+ #field .box{padding:13px}
+ #field .stats{gap:24px}
+ #field .stats strong{font-size:16px}
+ #field .grow{font-size:15px}
+ #field .gearMark{width:39px;height:39px}
+ #field .put{padding:8px}
+ #field .sendBack{padding:3px;min-width:44px}
+}
+#field #goBack{padding:7px 9px 7px 3px;gap:2px;background:#f1f6f4;border-color:transparent}
+#field .bar:has(#goBack:not([hidden])){gap:14px}
+#field #gearError{color:#a73920;font-size:14px;margin-bottom:12px}
+#field .form .danger{margin-left:auto;min-width:62px}
+#field .confirm{font-size:15px}
+#field #fieldResults .resultRow strong{flex-shrink:0}
+#simNavigation{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+#simNavigation button{margin:8px 0;min-height:44px}
+.fieldMode #simNavigation{display:none}
+@media(max-width:640px){
+ #field .bar:has(#goBack:not([hidden])){gap:7px}
+ #field .bar:has(#goBack:not([hidden])) #legacyOpen span{display:none}
+ #field .bar:has(#goBack:not([hidden])) #legacyOpen{width:42px}
+ #field .form .line button{min-width:auto}
+}
+@media(max-width:375px){
+ #field .bar:has(#goBack:not([hidden])) .brand svg{display:none}
+ #field .bar:has(#goBack:not([hidden])) #startTrip svg{display:none}
+}
+#field .stockLine{gap:6px;padding:6px 0}
+#field .stockLine .pickGear{padding:5px 0;gap:9px}
+#field .stockLine .put{flex-shrink:0;min-height:44px}
+#field .stockEdit,#field .stockDelete{padding:8px;min-width:44px;flex-shrink:0}
+#field .stockEdit{background:#f4f7f6;border-color:transparent}
+#field .stockDelete{color:#a23c2d;border-color:#efded9}
+#field .stockDelete:hover{background:#fff3f0}
+#field :is(#removeStock,#removeTrip){max-width:92vw;margin:auto;overflow-wrap:anywhere}
+#field :is(#removeStock,#removeTrip) strong{display:block;margin:16px 0 6px}
+#field :is(#removeStock,#removeTrip) p{font-size:15px;color:var(--muted)}
+#field :is(#removeStock,#removeTrip) .line{justify-content:flex-end;margin-top:24px}
+#field :is(#removeStock,#removeTrip) .danger{background:#aa3f2e;color:white;border-color:transparent}
+#field .stock .heading{flex-wrap:wrap}
+@media(max-width:500px),(min-width:801px) and (max-width:960px){
+ #field .stockLine .put svg{display:none}
+ #field .stockLine .put{padding:8px 10px}
+ #field .stockLine{gap:4px}
+ #field .stockLine .grow{font-size:15px}
+ #field .stockLine small{font-size:13px}
+}
+#field .stockLine .owned{font-weight:650;color:var(--green);margin-top:1px}
+#field .short{color:#a13f24}
+#field .form label[for=ownedQty]{margin-bottom:7px}
+#field .ownedStep{display:grid;grid-template-columns:48px 1fr 48px;gap:8px}
+#field .ownedStep button{min-width:44px;font-size:22px;padding:4px}
+#field .ownedStep input{text-align:center;margin:0;appearance:textfield}
+#field .ownedStep input::-webkit-inner-spin-button,#field .ownedStep input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+#field .form .ownedStep+small{margin-top:8px}
+#field #gearError{margin-top:15px}
+#field .stockLine .put{white-space:nowrap}
+#field .sendBack{flex-shrink:0;white-space:nowrap}
+@media(max-width:460px){#field .stockLine .put{padding:6px;font-size:13px}#field .item input[type=number]{width:54px;padding:8px 6px}}
+
+#field .currentTrip{margin-left:8px;display:inline-block;vertical-align:middle;color:#14654f;background:#e7f4ed;border-radius:8px;padding:2px 7px;font-size:12px}
+#field .tripUndo{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#f3f8f5;border-radius:12px;padding:8px 12px;font-size:14px}
+#field .tripUndo button{flex:none}
+#field .record .danger{margin-left:auto}
+@media(max-width:480px){
+ #field .record .line{display:grid;grid-template-columns:1fr 1.6fr auto;gap:6px}
+ #field .record .line button{padding:8px;font-size:14px}
+}
+#field .motionLane{position:fixed;z-index:15;overflow:hidden;pointer-events:none;contain:layout paint}
+#field .motionLane .item{position:absolute;top:8px;background:white;border-radius:13px;box-shadow:0 3px 9px #114f3921;pointer-events:none;will-change:transform,opacity}
+#field .motionLane .item *{pointer-events:none}
+@media(max-width:800px){#field .workspace{overflow-x:clip}}
+
+/* Give names the full first line, with controls beside the details. */
+@media(max-width:500px),(min-width:801px) and (max-width:1040px){
+ #field .item .gearMark,#field .resultRow .gearMark{width:35px;height:35px;border-radius:11px}
+ #field .item .gearMark svg,#field .resultRow .gearMark svg{width:22px;height:22px}
+ #field .stockLine{position:relative;gap:8px;padding:10px 0}
+ #field .stockLine .pickGear{position:relative;gap:8px;padding:0}
+ #field .stockLine>.gearMark{margin:0}
+ #field .stockLine .gearMark{align-self:flex-start;margin-top:1px}
+ #field .stockMeta{padding-right:98px;min-height:44px;margin-top:4px;display:flex;flex-direction:column;justify-content:center}
+ #field .pickGear .stockMeta{padding-right:158px}
+ #field .stockMeta small{margin-top:0}
+ #field .stockLine .put{position:absolute;bottom:0;right:96px;width:56px;font-size:13px;padding:6px}
+ #field .stockLine .put svg{display:none}
+ #field .stockLine .stockEdit,#field .stockLine .stockDelete{position:absolute;bottom:10px;right:0;width:44px;padding:5px}
+ #field .stockLine .stockEdit{right:48px}
+ #field .check{gap:8px}
+ #field .check .grow{font-size:15px}
+ #field .check small{font-size:13px}
+}
+@media(max-width:369px){
+ #field .stockLine .pickGear{padding-bottom:49px}
+ #field .pickGear .stockMeta{padding-right:0;min-height:0}
+ #field .check .gearMark{width:30px;height:30px}
+ #field .check .gearMark svg{width:20px;height:20px}
+}
+
+#field .filters .gearSort{
+ margin-left:auto;align-self:center;min-height:38px;border-radius:19px;
+ padding:6px 24px 6px 11px;font-size:13px;font-weight:600;color:#30574b;
+ appearance:none;-webkit-appearance:none;
+ background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='M3 5l4 4 4-4' fill='none' stroke='%2330574b' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 8px center;
+ cursor:pointer
+}

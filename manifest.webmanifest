@@ -1,0 +1,1 @@
+{"name": "내배낭", "short_name": "내배낭", "display": "standalone", "start_url": "./", "scope": "./", "background_color": "#f5f4ed", "theme_color": "#123f35", "icons": [{"src": "./icon.png", "sizes": "1024x1024", "type": "image/png"}]}
